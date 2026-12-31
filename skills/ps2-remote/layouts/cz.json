@@ -1,0 +1,876 @@
+{
+ "klid": "00000405",
+ "name": "Czech",
+ "source": "Windows ToUnicodeEx, scripts/make_layout.py",
+ "generated": "2026-12-23",
+ "dead_keys": [
+  {
+   "stroke": "equals",
+   "accent": "´"
+  },
+  {
+   "stroke": "backslash",
+   "accent": "¨"
+  },
+  {
+   "stroke": "lshift+backquote",
+   "accent": "°"
+  },
+  {
+   "stroke": "lshift+equals",
+   "accent": "ˇ"
+  },
+  {
+   "stroke": "ralt+2",
+   "accent": "ˇ"
+  },
+  {
+   "stroke": "ralt+3",
+   "accent": "^"
+  },
+  {
+   "stroke": "ralt+4",
+   "accent": "˘"
+  },
+  {
+   "stroke": "ralt+5",
+   "accent": "°"
+  },
+  {
+   "stroke": "ralt+6",
+   "accent": "˛"
+  },
+  {
+   "stroke": "ralt+7",
+   "accent": "`"
+  },
+  {
+   "stroke": "ralt+8",
+   "accent": "˙"
+  },
+  {
+   "stroke": "ralt+9",
+   "accent": "´"
+  },
+  {
+   "stroke": "ralt+0",
+   "accent": "˝"
+  },
+  {
+   "stroke": "ralt+minus",
+   "accent": "¨"
+  },
+  {
+   "stroke": "ralt+equals",
+   "accent": "¸"
+  }
+ ],
+ "chars": {
+  " ": [
+   "space"
+  ],
+  "!": [
+   "lshift+quote"
+  ],
+  "\"": [
+   "lshift+semicolon"
+  ],
+  "#": [
+   "ralt+x"
+  ],
+  "$": [
+   "ralt+semicolon"
+  ],
+  "%": [
+   "lshift+minus"
+  ],
+  "&": [
+   "ralt+c"
+  ],
+  "'": [
+   "lshift+backslash"
+  ],
+  "(": [
+   "lshift+rightbracket"
+  ],
+  ")": [
+   "rightbracket"
+  ],
+  "*": [
+   "ralt+slash"
+  ],
+  "+": [
+   "1"
+  ],
+  ",": [
+   "comma"
+  ],
+  "-": [
+   "slash"
+  ],
+  ".": [
+   "period"
+  ],
+  "/": [
+   "lshift+leftbracket"
+  ],
+  "0": [
+   "lshift+0"
+  ],
+  "1": [
+   "lshift+1"
+  ],
+  "2": [
+   "lshift+2"
+  ],
+  "3": [
+   "lshift+3"
+  ],
+  "4": [
+   "lshift+4"
+  ],
+  "5": [
+   "lshift+5"
+  ],
+  "6": [
+   "lshift+6"
+  ],
+  "7": [
+   "lshift+7"
+  ],
+  "8": [
+   "lshift+8"
+  ],
+  "9": [
+   "lshift+9"
+  ],
+  ":": [
+   "lshift+period"
+  ],
+  ";": [
+   "backquote"
+  ],
+  "<": [
+   "ralt+comma"
+  ],
+  "=": [
+   "minus"
+  ],
+  ">": [
+   "ralt+period"
+  ],
+  "?": [
+   "lshift+comma"
+  ],
+  "@": [
+   "ralt+v"
+  ],
+  "A": [
+   "lshift+a"
+  ],
+  "B": [
+   "lshift+b"
+  ],
+  "C": [
+   "lshift+c"
+  ],
+  "D": [
+   "lshift+d"
+  ],
+  "E": [
+   "lshift+e"
+  ],
+  "F": [
+   "lshift+f"
+  ],
+  "G": [
+   "lshift+g"
+  ],
+  "H": [
+   "lshift+h"
+  ],
+  "I": [
+   "lshift+i"
+  ],
+  "J": [
+   "lshift+j"
+  ],
+  "K": [
+   "lshift+k"
+  ],
+  "L": [
+   "lshift+l"
+  ],
+  "M": [
+   "lshift+m"
+  ],
+  "N": [
+   "lshift+n"
+  ],
+  "O": [
+   "lshift+o"
+  ],
+  "P": [
+   "lshift+p"
+  ],
+  "Q": [
+   "lshift+q"
+  ],
+  "R": [
+   "lshift+r"
+  ],
+  "S": [
+   "lshift+s"
+  ],
+  "T": [
+   "lshift+t"
+  ],
+  "U": [
+   "lshift+u"
+  ],
+  "V": [
+   "lshift+v"
+  ],
+  "W": [
+   "lshift+w"
+  ],
+  "X": [
+   "lshift+x"
+  ],
+  "Y": [
+   "lshift+z"
+  ],
+  "Z": [
+   "lshift+y"
+  ],
+  "[": [
+   "ralt+f"
+  ],
+  "\\": [
+   "ralt+q"
+  ],
+  "]": [
+   "ralt+g"
+  ],
+  "^": [
+   "ralt+3",
+   "space"
+  ],
+  "_": [
+   "lshift+slash"
+  ],
+  "`": [
+   "ralt+7",
+   "space"
+  ],
+  "a": [
+   "a"
+  ],
+  "b": [
+   "b"
+  ],
+  "c": [
+   "c"
+  ],
+  "d": [
+   "d"
+  ],
+  "e": [
+   "e"
+  ],
+  "f": [
+   "f"
+  ],
+  "g": [
+   "g"
+  ],
+  "h": [
+   "h"
+  ],
+  "i": [
+   "i"
+  ],
+  "j": [
+   "j"
+  ],
+  "k": [
+   "k"
+  ],
+  "l": [
+   "l"
+  ],
+  "m": [
+   "m"
+  ],
+  "n": [
+   "n"
+  ],
+  "o": [
+   "o"
+  ],
+  "p": [
+   "p"
+  ],
+  "q": [
+   "q"
+  ],
+  "r": [
+   "r"
+  ],
+  "s": [
+   "s"
+  ],
+  "t": [
+   "t"
+  ],
+  "u": [
+   "u"
+  ],
+  "v": [
+   "v"
+  ],
+  "w": [
+   "w"
+  ],
+  "x": [
+   "x"
+  ],
+  "y": [
+   "z"
+  ],
+  "z": [
+   "y"
+  ],
+  "{": [
+   "ralt+b"
+  ],
+  "|": [
+   "ralt+w"
+  ],
+  "}": [
+   "ralt+n"
+  ],
+  "~": [
+   "ralt+1"
+  ],
+  "¤": [
+   "ralt+backslash"
+  ],
+  "§": [
+   "quote"
+  ],
+  "¨": [
+   "backslash",
+   "space"
+  ],
+  "°": [
+   "lshift+backquote",
+   "space"
+  ],
+  "´": [
+   "equals",
+   "space"
+  ],
+  "·": [
+   "ralt+8",
+   "space"
+  ],
+  "¸": [
+   "ralt+equals",
+   "space"
+  ],
+  "À": [
+   "ralt+7",
+   "lshift+a"
+  ],
+  "Á": [
+   "equals",
+   "lshift+a"
+  ],
+  "Â": [
+   "ralt+3",
+   "lshift+a"
+  ],
+  "Ä": [
+   "backslash",
+   "lshift+a"
+  ],
+  "Å": [
+   "lshift+backquote",
+   "lshift+a"
+  ],
+  "Ç": [
+   "ralt+equals",
+   "lshift+c"
+  ],
+  "È": [
+   "ralt+7",
+   "lshift+e"
+  ],
+  "É": [
+   "equals",
+   "lshift+e"
+  ],
+  "Ê": [
+   "ralt+3",
+   "lshift+e"
+  ],
+  "Ë": [
+   "backslash",
+   "lshift+e"
+  ],
+  "Ì": [
+   "ralt+7",
+   "lshift+i"
+  ],
+  "Í": [
+   "equals",
+   "lshift+i"
+  ],
+  "Î": [
+   "ralt+3",
+   "lshift+i"
+  ],
+  "Ï": [
+   "backslash",
+   "lshift+i"
+  ],
+  "Ò": [
+   "ralt+7",
+   "lshift+o"
+  ],
+  "Ó": [
+   "equals",
+   "lshift+o"
+  ],
+  "Ô": [
+   "ralt+3",
+   "lshift+o"
+  ],
+  "Ö": [
+   "backslash",
+   "lshift+o"
+  ],
+  "×": [
+   "ralt+rightbracket"
+  ],
+  "Ù": [
+   "ralt+7",
+   "lshift+u"
+  ],
+  "Ú": [
+   "equals",
+   "lshift+u"
+  ],
+  "Û": [
+   "ralt+3",
+   "lshift+u"
+  ],
+  "Ü": [
+   "backslash",
+   "lshift+u"
+  ],
+  "Ý": [
+   "equals",
+   "lshift+z"
+  ],
+  "ß": [
+   "ralt+quote"
+  ],
+  "à": [
+   "ralt+7",
+   "a"
+  ],
+  "á": [
+   "8"
+  ],
+  "â": [
+   "ralt+3",
+   "a"
+  ],
+  "ä": [
+   "backslash",
+   "a"
+  ],
+  "å": [
+   "lshift+backquote",
+   "a"
+  ],
+  "ç": [
+   "ralt+equals",
+   "c"
+  ],
+  "è": [
+   "ralt+7",
+   "e"
+  ],
+  "é": [
+   "0"
+  ],
+  "ê": [
+   "ralt+3",
+   "e"
+  ],
+  "ë": [
+   "backslash",
+   "e"
+  ],
+  "ì": [
+   "ralt+7",
+   "i"
+  ],
+  "í": [
+   "9"
+  ],
+  "î": [
+   "ralt+3",
+   "i"
+  ],
+  "ï": [
+   "backslash",
+   "i"
+  ],
+  "ò": [
+   "ralt+7",
+   "o"
+  ],
+  "ó": [
+   "equals",
+   "o"
+  ],
+  "ô": [
+   "ralt+3",
+   "o"
+  ],
+  "ö": [
+   "backslash",
+   "o"
+  ],
+  "÷": [
+   "ralt+leftbracket"
+  ],
+  "ù": [
+   "ralt+7",
+   "u"
+  ],
+  "ú": [
+   "leftbracket"
+  ],
+  "û": [
+   "ralt+3",
+   "u"
+  ],
+  "ü": [
+   "backslash",
+   "u"
+  ],
+  "ý": [
+   "7"
+  ],
+  "ÿ": [
+   "backslash",
+   "z"
+  ],
+  "Ă": [
+   "ralt+4",
+   "lshift+a"
+  ],
+  "ă": [
+   "ralt+4",
+   "a"
+  ],
+  "Ą": [
+   "ralt+6",
+   "lshift+a"
+  ],
+  "ą": [
+   "ralt+6",
+   "a"
+  ],
+  "Ć": [
+   "equals",
+   "lshift+c"
+  ],
+  "ć": [
+   "equals",
+   "c"
+  ],
+  "Č": [
+   "lshift+equals",
+   "lshift+c"
+  ],
+  "č": [
+   "4"
+  ],
+  "Ď": [
+   "lshift+equals",
+   "lshift+d"
+  ],
+  "ď": [
+   "lshift+equals",
+   "d"
+  ],
+  "Đ": [
+   "ralt+d"
+  ],
+  "đ": [
+   "ralt+s"
+  ],
+  "Ė": [
+   "ralt+8",
+   "lshift+e"
+  ],
+  "ė": [
+   "ralt+8",
+   "e"
+  ],
+  "Ę": [
+   "ralt+6",
+   "lshift+e"
+  ],
+  "ę": [
+   "ralt+6",
+   "e"
+  ],
+  "Ě": [
+   "lshift+equals",
+   "lshift+e"
+  ],
+  "ě": [
+   "2"
+  ],
+  "Ğ": [
+   "ralt+4",
+   "lshift+g"
+  ],
+  "ğ": [
+   "ralt+4",
+   "g"
+  ],
+  "Ģ": [
+   "ralt+equals",
+   "lshift+g"
+  ],
+  "ģ": [
+   "ralt+equals",
+   "g"
+  ],
+  "Į": [
+   "ralt+6",
+   "lshift+i"
+  ],
+  "į": [
+   "ralt+6",
+   "i"
+  ],
+  "İ": [
+   "ralt+8",
+   "lshift+i"
+  ],
+  "ı": [
+   "ralt+8",
+   "i"
+  ],
+  "Ķ": [
+   "ralt+equals",
+   "lshift+k"
+  ],
+  "ķ": [
+   "ralt+equals",
+   "k"
+  ],
+  "Ĺ": [
+   "equals",
+   "lshift+l"
+  ],
+  "ĺ": [
+   "equals",
+   "l"
+  ],
+  "Ļ": [
+   "ralt+equals",
+   "lshift+l"
+  ],
+  "ļ": [
+   "ralt+equals",
+   "l"
+  ],
+  "Ľ": [
+   "lshift+equals",
+   "lshift+l"
+  ],
+  "ľ": [
+   "lshift+equals",
+   "l"
+  ],
+  "Ł": [
+   "ralt+l"
+  ],
+  "ł": [
+   "ralt+k"
+  ],
+  "Ń": [
+   "equals",
+   "lshift+n"
+  ],
+  "ń": [
+   "equals",
+   "n"
+  ],
+  "Ņ": [
+   "ralt+equals",
+   "lshift+n"
+  ],
+  "ņ": [
+   "ralt+equals",
+   "n"
+  ],
+  "Ň": [
+   "lshift+equals",
+   "lshift+n"
+  ],
+  "ň": [
+   "lshift+equals",
+   "n"
+  ],
+  "Ő": [
+   "ralt+0",
+   "lshift+o"
+  ],
+  "ő": [
+   "ralt+0",
+   "o"
+  ],
+  "Ŕ": [
+   "equals",
+   "lshift+r"
+  ],
+  "ŕ": [
+   "equals",
+   "r"
+  ],
+  "Ŗ": [
+   "ralt+equals",
+   "lshift+r"
+  ],
+  "ŗ": [
+   "ralt+equals",
+   "r"
+  ],
+  "Ř": [
+   "lshift+equals",
+   "lshift+r"
+  ],
+  "ř": [
+   "5"
+  ],
+  "Ś": [
+   "equals",
+   "lshift+s"
+  ],
+  "ś": [
+   "equals",
+   "s"
+  ],
+  "Ş": [
+   "ralt+equals",
+   "lshift+s"
+  ],
+  "ş": [
+   "ralt+equals",
+   "s"
+  ],
+  "Š": [
+   "lshift+equals",
+   "lshift+s"
+  ],
+  "š": [
+   "3"
+  ],
+  "Ţ": [
+   "ralt+equals",
+   "lshift+t"
+  ],
+  "ţ": [
+   "ralt+equals",
+   "t"
+  ],
+  "Ť": [
+   "lshift+equals",
+   "lshift+t"
+  ],
+  "ť": [
+   "lshift+equals",
+   "t"
+  ],
+  "Ů": [
+   "lshift+backquote",
+   "lshift+u"
+  ],
+  "ů": [
+   "semicolon"
+  ],
+  "Ű": [
+   "ralt+0",
+   "lshift+u"
+  ],
+  "ű": [
+   "ralt+0",
+   "u"
+  ],
+  "Ų": [
+   "ralt+6",
+   "lshift+u"
+  ],
+  "ų": [
+   "ralt+6",
+   "u"
+  ],
+  "Ÿ": [
+   "backslash",
+   "lshift+z"
+  ],
+  "Ź": [
+   "equals",
+   "lshift+y"
+  ],
+  "ź": [
+   "equals",
+   "y"
+  ],
+  "Ż": [
+   "ralt+8",
+   "lshift+y"
+  ],
+  "ż": [
+   "ralt+8",
+   "y"
+  ],
+  "Ž": [
+   "lshift+equals",
+   "lshift+y"
+  ],
+  "ž": [
+   "6"
+  ],
+  "ˇ": [
+   "lshift+equals",
+   "space"
+  ],
+  "˘": [
+   "ralt+4",
+   "space"
+  ],
+  "˛": [
+   "ralt+6",
+   "space"
+  ],
+  "˝": [
+   "ralt+0",
+   "space"
+  ],
+  "€": [
+   "ralt+e"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ps2-remote",
+  "description": "Drive a PC's keyboard and mouse through an ESP8266 PS/2 emulator: layout-aware typing, guarded clicks, pixel-accurate pointer positioning from a picture of the screen. Includes the emulator's firmware and client.",
+  "version": "2.3.6",
+  "author": { "name": "klubalo", "url": "https://github.com/klubalo" },
+  "repository": "https://github.com/klubalo/skill-ps2-remote",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["ps2", "keyboard", "mouse", "esp8266", "kvm", "remote-control"]
+}

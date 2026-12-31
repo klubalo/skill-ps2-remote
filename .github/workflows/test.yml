@@ -1,0 +1,37 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  firmware-host-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          g++ -std=c++17 -Wall -Wextra -I fw/test -I fw/lib/ps2dev/src \
+              fw/lib/ps2dev/src/*.cpp fw/test/test_ps2host.cpp -o test_ps2host
+          ./test_ps2host
+          g++ -std=c++17 -Wall -Wextra -I fw/lib/netcfg/src \
+              fw/lib/netcfg/src/netcfg.cpp fw/test/test_netcfg.cpp -o test_netcfg
+          ./test_netcfg
+  skill:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pillow
+      - run: python -I skills/ps2-remote/tests/version_check.py
+      - run: python -I skills/ps2-remote/tests/sim_test.py
+        env:
+          PYTHONUTF8: "1"

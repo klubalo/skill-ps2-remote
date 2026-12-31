@@ -1,0 +1,13 @@
+# private: Wi-Fi password and API token - start from fw/src/config.h.example
+fw/src/config.h
+# private: this user's devices, addresses and notes - start from devices.example.ini
+skills/ps2-remote/devices.ini
+# build output (images can carry config.h values)
+fw/.pio/
+*.bin
+*.elf
+*.exe
+__pycache__/
+.ruff_cache/
+# local scratch: build logs, test binaries, third-party reference sources
+work/

@@ -1,0 +1,294 @@
+{
+ "klid": "00000409",
+ "name": "US",
+ "source": "Windows ToUnicodeEx, scripts/make_layout.py",
+ "generated": "2026-12-23",
+ "dead_keys": [],
+ "chars": {
+  " ": [
+   "space"
+  ],
+  "!": [
+   "lshift+1"
+  ],
+  "\"": [
+   "lshift+quote"
+  ],
+  "#": [
+   "lshift+3"
+  ],
+  "$": [
+   "lshift+4"
+  ],
+  "%": [
+   "lshift+5"
+  ],
+  "&": [
+   "lshift+7"
+  ],
+  "'": [
+   "quote"
+  ],
+  "(": [
+   "lshift+9"
+  ],
+  ")": [
+   "lshift+0"
+  ],
+  "*": [
+   "lshift+8"
+  ],
+  "+": [
+   "lshift+equals"
+  ],
+  ",": [
+   "comma"
+  ],
+  "-": [
+   "minus"
+  ],
+  ".": [
+   "period"
+  ],
+  "/": [
+   "slash"
+  ],
+  "0": [
+   "0"
+  ],
+  "1": [
+   "1"
+  ],
+  "2": [
+   "2"
+  ],
+  "3": [
+   "3"
+  ],
+  "4": [
+   "4"
+  ],
+  "5": [
+   "5"
+  ],
+  "6": [
+   "6"
+  ],
+  "7": [
+   "7"
+  ],
+  "8": [
+   "8"
+  ],
+  "9": [
+   "9"
+  ],
+  ":": [
+   "lshift+semicolon"
+  ],
+  ";": [
+   "semicolon"
+  ],
+  "<": [
+   "lshift+comma"
+  ],
+  "=": [
+   "equals"
+  ],
+  ">": [
+   "lshift+period"
+  ],
+  "?": [
+   "lshift+slash"
+  ],
+  "@": [
+   "lshift+2"
+  ],
+  "A": [
+   "lshift+a"
+  ],
+  "B": [
+   "lshift+b"
+  ],
+  "C": [
+   "lshift+c"
+  ],
+  "D": [
+   "lshift+d"
+  ],
+  "E": [
+   "lshift+e"
+  ],
+  "F": [
+   "lshift+f"
+  ],
+  "G": [
+   "lshift+g"
+  ],
+  "H": [
+   "lshift+h"
+  ],
+  "I": [
+   "lshift+i"
+  ],
+  "J": [
+   "lshift+j"
+  ],
+  "K": [
+   "lshift+k"
+  ],
+  "L": [
+   "lshift+l"
+  ],
+  "M": [
+   "lshift+m"
+  ],
+  "N": [
+   "lshift+n"
+  ],
+  "O": [
+   "lshift+o"
+  ],
+  "P": [
+   "lshift+p"
+  ],
+  "Q": [
+   "lshift+q"
+  ],
+  "R": [
+   "lshift+r"
+  ],
+  "S": [
+   "lshift+s"
+  ],
+  "T": [
+   "lshift+t"
+  ],
+  "U": [
+   "lshift+u"
+  ],
+  "V": [
+   "lshift+v"
+  ],
+  "W": [
+   "lshift+w"
+  ],
+  "X": [
+   "lshift+x"
+  ],
+  "Y": [
+   "lshift+y"
+  ],
+  "Z": [
+   "lshift+z"
+  ],
+  "[": [
+   "leftbracket"
+  ],
+  "\\": [
+   "backslash"
+  ],
+  "]": [
+   "rightbracket"
+  ],
+  "^": [
+   "lshift+6"
+  ],
+  "_": [
+   "lshift+minus"
+  ],
+  "`": [
+   "backquote"
+  ],
+  "a": [
+   "a"
+  ],
+  "b": [
+   "b"
+  ],
+  "c": [
+   "c"
+  ],
+  "d": [
+   "d"
+  ],
+  "e": [
+   "e"
+  ],
+  "f": [
+   "f"
+  ],
+  "g": [
+   "g"
+  ],
+  "h": [
+   "h"
+  ],
+  "i": [
+   "i"
+  ],
+  "j": [
+   "j"
+  ],
+  "k": [
+   "k"
+  ],
+  "l": [
+   "l"
+  ],
+  "m": [
+   "m"
+  ],
+  "n": [
+   "n"
+  ],
+  "o": [
+   "o"
+  ],
+  "p": [
+   "p"
+  ],
+  "q": [
+   "q"
+  ],
+  "r": [
+   "r"
+  ],
+  "s": [
+   "s"
+  ],
+  "t": [
+   "t"
+  ],
+  "u": [
+   "u"
+  ],
+  "v": [
+   "v"
+  ],
+  "w": [
+   "w"
+  ],
+  "x": [
+   "x"
+  ],
+  "y": [
+   "y"
+  ],
+  "z": [
+   "z"
+  ],
+  "{": [
+   "lshift+leftbracket"
+  ],
+  "|": [
+   "lshift+backslash"
+  ],
+  "}": [
+   "lshift+rightbracket"
+  ],
+  "~": [
+   "lshift+backquote"
+  ]
+ }
+}

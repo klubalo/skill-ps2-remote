@@ -1,0 +1,8 @@
+{
+  "name": "skill-ps2-remote",
+  "description": "The ps2-remote skill",
+  "owner": { "name": "klubalo", "url": "https://github.com/klubalo" },
+  "plugins": [
+    { "name": "ps2-remote", "source": "./", "description": "Keyboard and mouse of a PC through an ESP8266 PS/2 emulator" }
+  ]
+}
