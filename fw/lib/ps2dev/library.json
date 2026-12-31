@@ -4,7 +4,7 @@
   "description": "PS/2 keyboard + mouse device (ESP8266/ESP32, Arduino framework). Host-testable core: all protocol logic depends only on a small HAL.",
   "keywords": ["ps2", "keyboard", "mouse", "emulator"],
   "license": "GPL-3.0-or-later",
-  "authors": [{"name": "esp_ps2_key_mouse"}],
+  "authors": [{"name": "klubalo"}],
   "repository": {"type": "git", "url": "https://example.invalid/esp_ps2_key_mouse"},
   "frameworks": "arduino",
   "platforms": ["espressif8266", "espressif32", "native"]
